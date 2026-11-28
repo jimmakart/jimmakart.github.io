@@ -227,6 +227,15 @@
     "id": "dance"
   },
   {
+    "name": "Depresion and self 2",
+    "image": "/media/depression-and-self.jpg",
+    "category": "paintings",
+    "dimensions": "50x50",
+    "materials": "acrylics",
+    "year": "2021",
+    "id": "depresion-and-self-2"
+  },
+  {
     "name": "Depresion and self",
     "image": "/media/depression-and-self-2-.jpg",
     "category": "paintings",
