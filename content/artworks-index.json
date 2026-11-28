@@ -396,6 +396,16 @@
     "id": "mock-up"
   },
   {
+    "name": "Monape",
+    "image": "/media/monaape.jpg",
+    "category": "paintings",
+    "dimensions": "40x40",
+    "series": "Creatures",
+    "materials": "acrylics",
+    "year": "2021",
+    "id": "monape"
+  },
+  {
     "name": "mums nightmare",
     "image": "/media/mums-nightmare.jpg",
     "category": "paintings",
