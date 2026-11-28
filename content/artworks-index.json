@@ -428,6 +428,16 @@
     "id": "planet-with-a-figure"
   },
   {
+    "name": "Plastic",
+    "image": "/media/plastic.jpg",
+    "category": "paintings",
+    "dimensions": "50x50",
+    "series": "Anthropocene",
+    "materials": "acrylics",
+    "year": "2021",
+    "id": "plastic"
+  },
+  {
     "name": "Portal stars",
     "image": "/media/portal-stars.jpg",
     "category": "illustrations",
