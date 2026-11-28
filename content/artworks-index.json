@@ -379,6 +379,16 @@
     "id": "medusa"
   },
   {
+    "name": "Memory",
+    "image": "/media/memory.jpg",
+    "category": "paintings",
+    "dimensions": "30x30",
+    "series": "Memory",
+    "materials": "mixed media ",
+    "year": "2021",
+    "id": "memory"
+  },
+  {
     "name": "mock up",
     "image": "/media/mock-up.jpg",
     "category": "illustrations",
