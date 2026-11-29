@@ -229,6 +229,16 @@
     "id": "creature-dr-seuss"
   },
   {
+    "name": "Creature hiding",
+    "image": "/media/creature-d.jpg",
+    "category": "paintings",
+    "dimensions": "40x40 ",
+    "series": "Creatures ",
+    "materials": "acrylics, fabrics ",
+    "year": "2022",
+    "id": "creature-hiding"
+  },
+  {
     "name": "Creature yellow",
     "image": "/media/creature-6-.jpg",
     "category": "paintings",
