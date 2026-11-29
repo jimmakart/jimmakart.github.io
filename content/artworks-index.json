@@ -285,6 +285,15 @@
     "id": "depresion-and-self"
   },
   {
+    "name": "Destruction ",
+    "image": "/media/destruction.jpg",
+    "category": "paintings",
+    "dimensions": "20x20 20x20",
+    "materials": "acrylics",
+    "year": "2023",
+    "id": "destruction"
+  },
+  {
     "name": "FART",
     "image": "/media/fart.jpg",
     "category": "paintings",
