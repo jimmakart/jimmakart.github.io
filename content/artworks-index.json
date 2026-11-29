@@ -172,6 +172,16 @@
     "id": "corner"
   },
   {
+    "name": "Creature",
+    "image": "/media/creature-11-.jpg",
+    "category": "paintings",
+    "dimensions": "30x30",
+    "series": "Creatures",
+    "materials": "acrylics",
+    "year": "2023",
+    "id": "creature-1"
+  },
+  {
     "name": "creature (4)",
     "image": "/media/creature (4).jpg",
     "category": "paintings",
