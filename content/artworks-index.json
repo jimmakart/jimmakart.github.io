@@ -208,6 +208,16 @@
   },
   {
     "name": "Creature close up",
+    "image": "/media/creature-close-4-.jpg",
+    "category": "paintings",
+    "dimensions": "20x20",
+    "series": "Creatures",
+    "materials": "acrylics",
+    "year": "2021",
+    "id": "creature-close-up-3"
+  },
+  {
+    "name": "Creature close up",
     "image": "/media/creature-close-3-.jpg",
     "category": "paintings",
     "id": "creature-close-up"
