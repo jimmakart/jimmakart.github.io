@@ -578,6 +578,16 @@
     "id": "s-2"
   },
   {
+    "name": "Slaughterhouse ",
+    "image": "/media/slaughterhouse.jpg",
+    "category": "paintings",
+    "dimensions": "40x40",
+    "series": "Anthropocene",
+    "materials": "acrylics",
+    "year": "2023",
+    "id": "slaughterhouse"
+  },
+  {
     "name": "Star pod",
     "image": "/media/star-pod.jpg",
     "category": "sculptures",
