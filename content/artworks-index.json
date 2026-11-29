@@ -240,6 +240,16 @@
   },
   {
     "name": "Creature yellow",
+    "image": "/media/creature-18-.jpg",
+    "category": "paintings",
+    "dimensions": "40x40",
+    "series": "Creatures ",
+    "materials": "acrylics ",
+    "year": "2022",
+    "id": "creature-yellow-1"
+  },
+  {
+    "name": "Creature yellow",
     "image": "/media/creature-6-.jpg",
     "category": "paintings",
     "id": "creature-yellow"
