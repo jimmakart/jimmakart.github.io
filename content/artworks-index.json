@@ -344,6 +344,16 @@
     "id": "gengar"
   },
   {
+    "name": "Goo creature",
+    "image": "/media/goo-creature.jpg",
+    "category": "paintings",
+    "dimensions": "30x30",
+    "series": "Creatures",
+    "materials": "acrylics, clay, paper,steel wire ",
+    "year": "2023",
+    "id": "goo-creature"
+  },
+  {
     "name": "Hands escaping",
     "image": "/media/hands-escaping-3-.bmp",
     "category": "sculptures",
