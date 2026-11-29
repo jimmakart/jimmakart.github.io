@@ -182,6 +182,16 @@
     "id": "creature-1"
   },
   {
+    "name": "Creature ",
+    "image": "/media/creature-22-.jpg",
+    "category": "paintings",
+    "dimensions": "40x40",
+    "series": "Creatures",
+    "materials": "acrylics",
+    "year": "2022",
+    "id": "creature-2"
+  },
+  {
     "name": "creature (4)",
     "image": "/media/creature (4).jpg",
     "category": "paintings",
