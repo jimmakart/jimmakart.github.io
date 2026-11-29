@@ -314,6 +314,15 @@
     "id": "destruction"
   },
   {
+    "name": "Escape of the icerino",
+    "image": "/media/escape-of-icerino.jpg",
+    "category": "paintings",
+    "dimensions": "30",
+    "materials": "acrylics",
+    "year": "2024",
+    "id": "escape-of-the-icerino"
+  },
+  {
     "name": "FART",
     "image": "/media/fart.jpg",
     "category": "paintings",
