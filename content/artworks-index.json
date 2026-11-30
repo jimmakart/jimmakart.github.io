@@ -622,6 +622,16 @@
     "id": "purple-god"
   },
   {
+    "name": "Raven",
+    "image": "/media/raven.jpg",
+    "category": "paintings",
+    "dimensions": "50x30",
+    "series": "Creatures",
+    "materials": "mixed media",
+    "year": "2020",
+    "id": "raven"
+  },
+  {
     "name": "S 2",
     "image": "/media/s-2.jpg",
     "category": "illustrations",
