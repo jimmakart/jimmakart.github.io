@@ -200,6 +200,16 @@
     "id": "creature-2"
   },
   {
+    "name": "Creature",
+    "image": "/media/creature-15-.jpg",
+    "category": "paintings",
+    "dimensions": "40x40  ",
+    "series": "Creatures",
+    "materials": "acrylics",
+    "year": "2021",
+    "id": "creature-3"
+  },
+  {
     "name": "creature (4)",
     "image": "/media/creature (4).jpg",
     "category": "paintings",
