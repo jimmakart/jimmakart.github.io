@@ -550,6 +550,16 @@
     "id": "mums-nightmare"
   },
   {
+    "name": "My dreams",
+    "image": "/media/my-dreams.jpg",
+    "category": "paintings",
+    "dimensions": "30x50",
+    "series": "Creatures ",
+    "materials": "acrylics ",
+    "year": "2020",
+    "id": "my-dreams"
+  },
+  {
     "name": "my nightmares",
     "image": "/media/my-nightmares.jpg",
     "category": "paintings",
