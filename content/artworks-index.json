@@ -525,6 +525,15 @@
     "id": "my-nightmares"
   },
   {
+    "name": "Nefeli ",
+    "image": "/media/nefeli-p.jpg",
+    "category": "paintings",
+    "series": "Portaits",
+    "materials": "acrylics ",
+    "year": "2021 ",
+    "id": "nefeli"
+  },
+  {
     "name": "Passengers ",
     "image": "/media/dimitris-makrynikas-05-passengers.jpg",
     "category": "sculptures",
