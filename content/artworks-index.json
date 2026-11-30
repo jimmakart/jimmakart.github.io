@@ -433,6 +433,16 @@
     "id": "landscape-of-a-planet-with-a-creature"
   },
   {
+    "name": "Lovebird",
+    "image": "/media/lovebird.jpeg",
+    "category": "paintings",
+    "dimensions": "20x10",
+    "series": "Creatures ",
+    "materials": "acrylics ",
+    "year": "2023",
+    "id": "lovebird"
+  },
+  {
     "name": "Maintenance",
     "image": "/media/dimitris-makrynikas-06a-maintenance-1-ed.jpg",
     "category": "sculptures",
