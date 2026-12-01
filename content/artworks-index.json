@@ -293,6 +293,15 @@
     "id": "creature"
   },
   {
+    "name": "Creatures series",
+    "image": "/media/img_1134.jpg",
+    "category": "installations",
+    "series": "Creatures",
+    "materials": "mixed media",
+    "year": "2020",
+    "id": "creatures-series"
+  },
+  {
     "name": "Dance",
     "image": "/media/dance.jpg",
     "category": "paintings",
