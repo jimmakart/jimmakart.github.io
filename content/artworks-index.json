@@ -857,6 +857,16 @@
   },
   {
     "name": "Stars",
+    "image": "/media/stars.jpg",
+    "category": "paintings",
+    "dimensions": "20x20",
+    "series": "Cosmic",
+    "materials": "acrylics, pin",
+    "year": "2020",
+    "id": "stars-1"
+  },
+  {
+    "name": "Stars",
     "image": "/media/illustration69-01.jpg",
     "category": "illustrations",
     "year": "2025",
