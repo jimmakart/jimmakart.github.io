@@ -567,6 +567,15 @@
     "id": "landscape-of-a-planet-with-a-creature"
   },
   {
+    "name": "Looking",
+    "image": "/media/looking.jpg",
+    "category": "paintings",
+    "dimensions": "30x30",
+    "materials": "acrylics",
+    "year": "2018",
+    "id": "looking"
+  },
+  {
     "name": "Lovebird",
     "image": "/media/lovebird.jpeg",
     "category": "paintings",
