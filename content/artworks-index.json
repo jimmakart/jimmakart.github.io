@@ -496,6 +496,15 @@
     "id": "good-evil"
   },
   {
+    "name": "Hand n",
+    "image": "/media/hand-n.jpg",
+    "category": "paintings",
+    "dimensions": "10x10",
+    "materials": "acrylics",
+    "year": "2019",
+    "id": "hand-n"
+  },
+  {
     "name": "Hands escaping",
     "image": "/media/hands-escaping-3-.bmp",
     "category": "sculptures",
