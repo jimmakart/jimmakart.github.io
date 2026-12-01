@@ -301,6 +301,16 @@
     "id": "creature-dr-seuss"
   },
   {
+    "name": "Creature explosion",
+    "image": "/media/creature-16-.jpg",
+    "category": "paintings",
+    "dimensions": "20x20",
+    "series": "Creatures",
+    "materials": "acrylics",
+    "year": "2018",
+    "id": "creature-explosion"
+  },
+  {
     "name": "Creature hiding",
     "image": "/media/creature-d.jpg",
     "category": "paintings",
