@@ -844,6 +844,15 @@
     "id": "s-2"
   },
   {
+    "name": "Self portrait ",
+    "image": "/media/selfportait.jpg",
+    "category": "paintings",
+    "dimensions": "40x50",
+    "materials": "acrylics ",
+    "year": "2019",
+    "id": "self-portrait"
+  },
+  {
     "name": "Sex",
     "image": "/media/sex.jpg",
     "category": "paintings",
