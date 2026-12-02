@@ -254,6 +254,16 @@
     "id": "corner"
   },
   {
+    "name": "Cosmic creature",
+    "image": "/media/1729947627656.jpeg",
+    "category": "paintings",
+    "dimensions": "30x50",
+    "series": "Creatures ",
+    "materials": "acrylics",
+    "year": "2022",
+    "id": "cosmic-creature"
+  },
+  {
     "name": "Creature 1 echolocation",
     "image": "/media/creature-9-.jpg",
     "category": "paintings",
