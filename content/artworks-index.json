@@ -835,6 +835,15 @@
     "id": "s-2"
   },
   {
+    "name": "Sex",
+    "image": "/media/sex.jpg",
+    "category": "paintings",
+    "dimensions": "30x20",
+    "materials": "acrylics  ",
+    "year": "2019",
+    "id": "sex"
+  },
+  {
     "name": "Slaughterhouse ",
     "image": "/media/slaughterhouse-2-.jpg",
     "category": "paintings",
