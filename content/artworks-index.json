@@ -304,6 +304,16 @@
     "id": "creature-3"
   },
   {
+    "name": "Creature 4 metal horns",
+    "image": "/media/creature-12-.jpg",
+    "category": "paintings",
+    "dimensions": "50x50",
+    "series": "Creatures",
+    "materials": "acrylics",
+    "year": "2020",
+    "id": "creature-4-metal-horns"
+  },
+  {
     "name": "creature (4)",
     "image": "/media/creature (4).jpg",
     "category": "paintings",
