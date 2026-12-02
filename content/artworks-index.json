@@ -244,6 +244,16 @@
     "id": "corner"
   },
   {
+    "name": "Creature 1 echolocation",
+    "image": "/media/creature-9-.jpg",
+    "category": "paintings",
+    "dimensions": "50x50",
+    "series": "Creatures ",
+    "materials": "acrylics ",
+    "year": "2020",
+    "id": "creature-1-echolocation"
+  },
+  {
     "name": "Creature",
     "image": "/media/creature-11-.jpg",
     "category": "paintings",
