@@ -129,6 +129,16 @@
     "id": "banana-dimensions"
   },
   {
+    "name": "Blue map",
+    "image": "/media/blue-map.jpg",
+    "category": "paintings",
+    "dimensions": "30x30x30",
+    "series": "Creatures ",
+    "materials": "acrylics ",
+    "year": "2022 ",
+    "id": "blue-map"
+  },
+  {
     "name": "Blue S",
     "image": "/media/blue-s.jpg",
     "category": "digital",
