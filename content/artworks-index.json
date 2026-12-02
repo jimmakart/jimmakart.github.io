@@ -264,6 +264,16 @@
     "id": "creature-1"
   },
   {
+    "name": "Creature 2 jellyfish",
+    "image": "/media/creature-14-.jpg",
+    "category": "paintings",
+    "dimensions": "50x50",
+    "series": "Creatures ",
+    "materials": "acrylics",
+    "year": "2020",
+    "id": "creature-2-jellyfish"
+  },
+  {
     "name": "Creature ",
     "image": "/media/creature-22-.jpg",
     "category": "paintings",
