@@ -406,6 +406,16 @@
     "id": "creatures-series"
   },
   {
+    "name": "Crystal echo",
+    "image": "/media/crystalecho.jpg",
+    "category": "paintings",
+    "dimensions": "30x30x30",
+    "series": "Creatures",
+    "materials": "acrylics",
+    "year": "2022",
+    "id": "crystal-echo"
+  },
+  {
     "name": "Dance",
     "image": "/media/dance.jpg",
     "category": "paintings",
