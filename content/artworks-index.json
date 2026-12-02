@@ -284,6 +284,16 @@
     "id": "creature-2"
   },
   {
+    "name": "Creature 3 flying",
+    "image": "/media/creature-13-.jpg",
+    "category": "paintings",
+    "dimensions": "50x50",
+    "series": "Creatures",
+    "materials": "acrylics ",
+    "year": "2022 ",
+    "id": "creature-3-flying"
+  },
+  {
     "name": "Creature",
     "image": "/media/creature-15-.jpg",
     "category": "paintings",
