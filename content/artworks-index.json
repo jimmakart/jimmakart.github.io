@@ -1033,6 +1033,14 @@
   },
   {
     "name": "Self portrait ",
+    "image": "/media/illustration29-2-.png",
+    "category": "digital",
+    "series": "Portraits ",
+    "year": "2024",
+    "id": "self-portrait-1"
+  },
+  {
+    "name": "Self portrait ",
     "image": "/media/selfportait.jpg",
     "category": "paintings",
     "dimensions": "40x50",
