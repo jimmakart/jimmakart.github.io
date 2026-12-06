@@ -882,6 +882,15 @@
     "id": "monape"
   },
   {
+    "name": "morningstar ",
+    "image": "/media/1734382555579.jpeg",
+    "category": "sculptures",
+    "dimensions": "50x20",
+    "materials": "wool, fabric,paper",
+    "year": "2024",
+    "id": "morningstar"
+  },
+  {
     "name": "Mummy creature",
     "image": "/media/mummy-creature.jpg",
     "category": "paintings",
