@@ -962,6 +962,14 @@
     "id": "neon-creature"
   },
   {
+    "name": "Outer space",
+    "image": "/media/rosy-01.jpg",
+    "category": "digital",
+    "series": "Creatures",
+    "year": "2024",
+    "id": "outer-space"
+  },
+  {
     "name": "Passengers ",
     "image": "/media/dimitris-makrynikas-05-passengers.jpg",
     "category": "sculptures",
